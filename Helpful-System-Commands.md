@@ -13,10 +13,11 @@ curl -s -H "Content-Type: application/json" -H "X-Api-Key: <API_KEY>" -X POST -d
 ```
 * [PSU Control](https://plugins.octoprint.org/plugins/psucontrol/) plugin
 ```
+/home/pi/oprint/bin/octoprint plugins psucontrol:on
+```
 
 * [Tuya Smartplug](https://plugins.octoprint.org/plugins/tuyasmartplug/) plugin
 ```
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: <API_KEY>" -X POST -d '{ "command":"turnOn", "label": "<Plug's Label>" }' http://localhost/api/plugin/tuyasmartplug
 ```
-/home/pi/oprint/bin/octoprint plugins psucontrol:on
-```
+
