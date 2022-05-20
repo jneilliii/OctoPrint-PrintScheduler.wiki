@@ -15,6 +15,7 @@ curl -s -H "Content-Type: application/json" -H "X-Api-Key: <API_KEY>" -X POST -d
 ```
 /home/pi/oprint/bin/octoprint plugins psucontrol:on
 ```
+**NOTE:** if you changed the username on your pi from the default or manually installed, change the path above as appropriate.
 
 * [Tuya Smartplug](https://plugins.octoprint.org/plugins/tuyasmartplug/) plugin
 ```
